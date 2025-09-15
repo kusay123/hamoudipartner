@@ -1,0 +1,91 @@
+{
+  "project_info": {
+    "project_number": "971501285923",
+    "firebase_url": "https://hamoudi-7054dvr-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "hamoudi-7054dvr",
+    "storage_bucket": "hamoudi-7054dvr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971501285923:android:07071bb8c1a16eb7207796",
+        "android_client_info": {
+          "package_name": "com.hamoudi.vr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "971501285923-a6sb94c49hbkmveqo7vt2eqd83slfnfd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hamoudi.vr",
+            "certificate_hash": "4dfd8bcd3d2d0957d024eb3eb0e6f1c94e28381b"
+          }
+        },
+        {
+          "client_id": "971501285923-c5je9o51oqcs37g4un7plh0dlu8em132.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHDViRBNdRwIXRtIJsexM9eOls2sMDkMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "971501285923-c5je9o51oqcs37g4un7plh0dlu8em132.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "971501285923-7is47kudb193o5l2sovl52l131m2e7ai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hamoudi.vr"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971501285923:android:3edcec53cfef9f88207796",
+        "android_client_info": {
+          "package_name": "com.hamoudipartner.vr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "971501285923-c5je9o51oqcs37g4un7plh0dlu8em132.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHDViRBNdRwIXRtIJsexM9eOls2sMDkMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "971501285923-c5je9o51oqcs37g4un7plh0dlu8em132.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "971501285923-7is47kudb193o5l2sovl52l131m2e7ai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hamoudi.vr"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
