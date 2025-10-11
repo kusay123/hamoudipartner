@@ -27,6 +27,14 @@ Future addOrUpdateProductApi(
       );
     }
 
+    // If the response is null (non-200 or empty body), avoid decoding to prevent crash
+    if (response == null) {
+      return {
+        ApiAndParams.status: "0",
+        ApiAndParams.message: "Something went wrong. Please try again.",
+      };
+    }
+
     return json.decode(response);
   } catch (e) {
     rethrow;
@@ -43,6 +51,13 @@ Future deleteProductApi({
       params: params,
       isPost: true,
     );
+
+    if (response == null) {
+      return {
+        ApiAndParams.status: "0",
+        ApiAndParams.message: "Something went wrong. Please try again.",
+      };
+    }
 
     return json.decode(response);
   } catch (e) {
@@ -61,6 +76,13 @@ Future getProductById({
       isPost: false,
     );
 
+    if (response == null) {
+      return {
+        ApiAndParams.status: "0",
+        ApiAndParams.message: "Something went wrong. Please try again.",
+      };
+    }
+
     return json.decode(response);
   } catch (e) {
     rethrow;
@@ -77,6 +99,13 @@ Future getTagsApi({
       params: params,
       isPost: false,
     );
+
+    if (response == null) {
+      return {
+        ApiAndParams.status: "0",
+        ApiAndParams.message: "Something went wrong. Please try again.",
+      };
+    }
 
     return json.decode(response);
   } catch (e) {
